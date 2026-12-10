@@ -1,0 +1,7 @@
+idVacina,nome,tipo,idFabricante
+1,Comirnaty,COVID-19,1
+2,CoronaVac,COVID-19,2
+3,AstraZeneca,COVID-19,3
+4,Spikevax,COVID-19,4
+5,Hexaxim,Hexavalente,5
+6,Vacina experimental,Experimental,NULL

@@ -1,0 +1,7 @@
+CREATE DATABASE VacinacaoDB;
+GO
+
+USE VacinacaoDB;
+GO
+
+SELECT DB_NAME() AS BancoAtual;
