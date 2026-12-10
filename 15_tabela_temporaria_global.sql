@@ -1,6 +1,10 @@
 USE VacinacaoDB;
 GO
 
+-- Remover a tabela temporária anterior
+DROP TABLE IF EXISTS ##Fabricantes;
+GO
+
 -- Criar tabela temporária global
 SELECT *
 INTO ##Fabricantes
